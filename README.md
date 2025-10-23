@@ -1,4 +1,3 @@
-![suraj perera Banner](https://github.com/Adityakanoi2001/Adityakanoi2001/blob/8b3abf28d4d62728caf9ee9c177f48b058cbb997/assets/ASK%20Banner%20Image%20Github.png)
 <p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
 <h1 align="center">Hi 👋, I'm suraj perera</h1>
 <h3 align="center">Passionate IT Student | Difernt World of Technology Explorin with me. </h3>
